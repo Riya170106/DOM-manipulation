@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Color Change</title>
+</head>
+
+<body id="page">
+
+<h1 id="text">Basic JavaScript</h1>
+<p>Learning basic JavaScript</p>
+
+<button id="button-id">Change Color</button>
+
+<script>
+
+const button = document.getElementById("button-id");
+const heading = document.getElementById("text");
+const body = document.getElementById("page");
+
+button.addEventListener("click", function(){
+
+    heading.style.color = "white";
+    body.style.backgroundColor = "blue";
+
+});
+
+</script>
+
+</body>
+</html>
